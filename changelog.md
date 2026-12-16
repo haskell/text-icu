@@ -1,6 +1,7 @@
 Unreleased
 
 * Drop support for GHC 7.10
+* Support Unicode blocks introduced in ICU 74, 76, 78 and 79 (#103)
 
 0.8.0.5
 
