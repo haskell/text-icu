@@ -491,6 +491,44 @@ data BlockCode =
   | Kawi
   | NagMundari
 
+    -- New block in Unicode 15.1 (ICU 74)
+
+  | CjkUnifiedIdeographsExtensionI
+
+    -- New blocks in Unicode 16.0 (ICU 76)
+
+  | EgyptianHieroglyphsExtendedA
+  | Garay
+  | GurungKhema
+  | KiratRai
+  | MyanmarExtendedC
+  | OlOnal
+  | Sunuwar
+  | SymbolsForLegacyComputingSupplement
+  | Todhri
+  | TuluTigalari
+
+    -- New blocks in Unicode 17.0 (ICU 78)
+
+  | BeriaErfe
+  | CjkUnifiedIdeographsExtensionJ
+  | MiscellaneousSymbolsSupplement
+  | SharadaSupplement
+  | Sidetic
+  | TaiYo
+  | TangutComponentsSupplement
+  | TolongSiki
+
+    -- New blocks in Unicode 18.0 (ICU 79)
+
+  | ArchaicCuneiformNumerals
+  | BengaliSupplement
+  | Jurchen
+  | JurchenRadicals
+  | MiscellaneousSymbolsAndArrowsExtended
+  | MusicalSymbolsSupplement
+  | Seal
+
   deriving (Eq, Enum, Bounded, Show)
 
 instance NFData BlockCode where

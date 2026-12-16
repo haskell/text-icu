@@ -181,6 +181,17 @@ testCases =
      ,[I.ChessSymbols, I.NoBlock, I.NoBlock]
       -- ICU < 72 does not have last two codes
      ]
+  ,Test.HUnit.TestLabel "new Unicode blocks" $ Test.HUnit.TestCase $ do
+     let check c block = do
+           -- Each sample was assigned when its block was introduced.
+           let expected = if I.property I.GeneralCategory c == I.GeneralOtherType
+                          then I.NoBlock else block
+           I.blockCode c @?= expected
+           I.property I.Block c @?= expected
+     check '\x2EBF0' I.CjkUnifiedIdeographsExtensionI
+     check '\x10D40' I.Garay
+     check '\x323B0' I.CjkUnifiedIdeographsExtensionJ
+     check '\x3D000' I.Seal
   ,I.direction '\x2068' ~?= I.FirstStrongIsolate
   ,I.getSkeleton I.spoof Nothing "\1089\1072t" ~?= "cat"
   ,S.shapeArabic [S.LettersShape] (nosp "ا ب ت ث") ~?= (nosp "ﺍ ﺑ ﺘ ﺚ")
