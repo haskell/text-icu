@@ -37,7 +37,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
 
-    - uses: haskell-actions/setup@v2.13.0
+    - uses: haskell-actions/setup@v2.13.1
       with:
         enable-stack: true
         stack-no-global: true
